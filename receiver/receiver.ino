@@ -1,6 +1,5 @@
 #include <SPI.h>
 #include <LoRa.h>
-
 #include <WiFi.h>
 #include <HTTPClient.h>
 #include <WiFiClient.h>
@@ -20,7 +19,7 @@ void setup() {
   //setup LoRa transceiver module
   LoRa.setPins(ss, rst, dio0);
 
-  while (!LoRa.begin(915E6)) {
+  while (!LoRa.begin(865E6)) {
     Serial.println(".");
     delay(500);
   }

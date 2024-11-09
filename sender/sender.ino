@@ -15,7 +15,7 @@ void setup() {
   Serial.begin(9600);
   dht.begin();
   LoRa.setPins(NSS, RST, DIO0);
-  LoRa.begin(433E6);
+  LoRa.begin(865E6);
   pinMode(MOISTURE_PIN, INPUT);
   pinMode(RAIN_PIN, INPUT);
   delay(200);
